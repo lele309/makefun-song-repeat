@@ -1,6 +1,6 @@
 from pathlib import Path
 
-looped_track = "'Holocene' by Bon Iver — I loop it for the hush before 'you're in the house,' when the winter bus goes quiet and my breath fogs the window."
-looped_destination = Path("/output/entry.txt")
-looped_destination.parent.mkdir(parents=True, exist_ok=True)
-looped_destination.write_text(looped_track.strip())
+night_track = "'Holocene' by Bon Iver — forty-one plays on one night train, because that hush before 'you're in the house' made the dark windows feel like they were listening back."
+night_target = Path("/output/entry.txt")
+night_target.parent.mkdir(parents=True, exist_ok=True)
+night_target.write_text(night_track.strip(), encoding="utf-8")
